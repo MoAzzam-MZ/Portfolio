@@ -2,8 +2,7 @@
 (function () {
   var saved = null;
   try { saved = localStorage.getItem("theme"); } catch (e) {}
-  var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
-  document.documentElement.setAttribute("data-theme", saved || (prefersDark ? "dark" : "light"));
+  document.documentElement.setAttribute("data-theme", saved || "dark");
 })();
 
 function el(tag, className, text) {
@@ -24,12 +23,16 @@ function projectRow(p) {
   var a = el("a", "", p.title);
   a.href = "project.html?id=" + p.id;
   h3.appendChild(a);
-  body.appendChild(h3);
   body.appendChild(el("p", "meta", projectMeta(p)));
+  body.appendChild(h3);
   body.appendChild(el("p", "", p.summary));
   var tags = el("ul", "tags");
   p.tech.forEach(function (t) { tags.appendChild(el("li", "", t)); });
   body.appendChild(tags);
+  var more = el("a", "card-link", "View project \u2192");
+  more.href = "project.html?id=" + p.id;
+  more.setAttribute("aria-label", "View project: " + p.title);
+  body.appendChild(more);
   li.appendChild(body);
   return li;
 }
