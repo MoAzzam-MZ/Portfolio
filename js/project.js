@@ -20,8 +20,7 @@ document.addEventListener("DOMContentLoaded", function () {
   box.appendChild(a);
 
   // previous / next links
-  var nav = el("p");
-  nav.style.marginTop = "2rem";
+  var nav = el("p", "project-nav");
   var prev = projects.find(function (x) { return x.id === p.id - 1; });
   var next = projects.find(function (x) { return x.id === p.id + 1; });
   if (prev) { var pa = el("a", "", "Previous: " + prev.title); pa.href = "project.html?id=" + prev.id; nav.appendChild(pa); }
