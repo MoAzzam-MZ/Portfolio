@@ -60,7 +60,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     if (FORMSPREE_ENDPOINT.indexOf("YOUR_FORM_ID") !== -1) {
       showError("This form is not configured yet, so your message was not sent. " +
-        "Please reach me on GitHub instead: MoAzzam-MZ or MohamedAzzam-CS.");
+        "Please reach me on GitHub instead: MoAzzam-MZ.");
       return;
     }
 
@@ -85,7 +85,7 @@ document.addEventListener("DOMContentLoaded", function () {
     }).catch(function () {
       setSending(false);
       showError("Something went wrong and your message was not sent. " +
-        "Please try again, or reach me on GitHub: MoAzzam-MZ or MohamedAzzam-CS.");
+        "Please try again, or reach me on GitHub: MoAzzam-MZ.");
     });
   });
 });
