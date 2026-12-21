@@ -60,5 +60,15 @@ const projects = [
     details: "A Data Structures course project. The stack, queue, hash table and expression tree are all written by hand without ready-made libraries. A tokenizer handles decimals and negative signs, the shunting-yard algorithm converts infix expressions to postfix, and results are read from and written to text files.",
     tech: ["Java", "Data structures", "File I/O"],
     link: "https://github.com/mohamed-shaban3/ExpressionSimulator"
+  },
+  {
+    id: 7,
+    title: "Arabic Translator (DeepL + Gemini) — Firefox Add-on",
+    account: "Personal project",
+    forkOf: "",
+    summary: "A Firefox add-on I built for my own use to translate content into Arabic with DeepL and Gemini.",
+    details: "A personal Firefox add-on for translating content into Arabic, powered by DeepL and Gemini. I built it for my own daily use and iterate on it privately; it is not published for the public.",
+    tech: ["JavaScript", "Browser Extension", "Firefox", "DeepL API", "Gemini API"],
+    link: ""
   }
 ];

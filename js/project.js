@@ -15,9 +15,11 @@ document.addEventListener("DOMContentLoaded", function () {
   box.appendChild(el("h1", "", p.title));
   box.appendChild(el("p", "detail-meta", projectMeta(p) + " \u2022 " + p.tech.join(", ")));
   box.appendChild(el("p", "", p.details));
-  var a = el("a", "btn", "View repository on GitHub");
-  a.href = p.link;
-  box.appendChild(a);
+  if (p.link) {
+    var a = el("a", "btn", "View repository on GitHub");
+    a.href = p.link;
+    box.appendChild(a);
+  }
 
   // previous / next links
   var nav = el("p", "project-nav");
